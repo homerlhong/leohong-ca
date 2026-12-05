@@ -3,144 +3,165 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lichuan Leo Hong — Physician-Scientist · Medical &amp; Pharma Analytics</title>
-<meta name="description" content="Dual-track portfolio: RCT clinical-trial statistical programming and regulatory submissions, and RWE causal real-world evidence research. SAS · R · CDISC · ICES. Toronto, Canada.">
+<title>Lichuan Leo Hong — Physician-Scientist · Statistical Programming &amp; Real-World Evidence</title>
+<meta name="description" content="Physician-scientist and senior statistical programming & real-world evidence professional in Toronto, Canada. Clinical trials (RCT), regulatory submissions, causal inference (TTE, IPTW) on population data.">
 <style>
   :root{
-    --bg:#ffffff; --text:#1a1d21; --muted:#5b6470; --line:#e3e7ec;
-    --accent:#0b5cad; --accent2:#7a3ea1; --card:#f6f8fa;
+    --navy:#0F172A; --bg:#ffffff; --text:#1a1d21; --muted:#5b6470; --line:#e3e7ec;
+    --accent:#0F172A; --accent2:#33507e; --card:#f4f6f9;
   }
   @media (prefers-color-scheme: dark){
-    :root{ --bg:#101418; --text:#e8ecf1; --muted:#9aa5b1; --line:#262d36; --accent:#5ea8e8; --accent2:#c39ae0; --card:#171c22; }
+    :root{ --bg:#0d1320; --text:#e8ecf1; --muted:#9aa5b1; --line:#26314a; --accent:#8fb4e8; --accent2:#8fb4e8; --card:#131c30; }
   }
   *{ box-sizing:border-box; margin:0; padding:0; }
   body{ font-family:"Optimistic AI VF", system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--text); line-height:1.6; font-size:17px; }
-  .wrap{ max-width:880px; margin:0 auto; padding:56px 24px 72px; }
-  header{ border-bottom:1px solid var(--line); padding-bottom:28px; margin-bottom:36px; }
-  h1{ font-size:2.1rem; line-height:1.2; letter-spacing:-.01em; }
-  .kicker{ margin-top:8px; font-size:1.05rem; font-weight:600; color:var(--accent); }
-  .tagline{ margin-top:10px; font-size:1.08rem; color:var(--muted); max-width:46em; }
+  .wrap{ max-width:860px; margin:0 auto; padding:0 24px 72px; }
+  nav{ position:sticky; top:0; background:var(--navy); z-index:10; }
+  nav .bar{ max-width:860px; margin:0 auto; padding:12px 24px; display:flex; flex-wrap:wrap; gap:6px 18px; align-items:center; }
+  nav a{ color:#dbe4f0; text-decoration:none; font-size:.95rem; font-weight:600; }
+  nav a:hover{ color:#fff; }
+  .langs{ margin-left:auto; display:flex; gap:4px; }
+  .langs button{ background:transparent; border:1px solid #33507e; color:#dbe4f0; border-radius:6px; padding:4px 10px; font:600 .85rem system-ui,sans-serif; cursor:pointer; }
+  .langs button[aria-current="true"]{ background:#dbe4f0; color:var(--navy); }
+  header{ padding:52px 0 8px; }
+  h1{ font-size:2.15rem; line-height:1.2; letter-spacing:-.01em; }
+  .degrees{ margin-top:6px; font-weight:700; color:var(--accent2); }
+  .role-line{ margin-top:4px; font-size:1.12rem; font-weight:600; }
+  .tagline{ margin-top:12px; font-size:1.08rem; color:var(--muted); }
+  .creed{ margin-top:14px; font-size:1.02rem; font-weight:600; letter-spacing:.01em; }
   .meta{ margin-top:16px; display:flex; flex-wrap:wrap; gap:8px 20px; font-size:.95rem; }
-  .meta a{ color:var(--accent); text-decoration:none; }
-  .meta a:hover{ text-decoration:underline; }
-  section{ margin-bottom:38px; }
-  h2{ font-size:1.15rem; text-transform:uppercase; letter-spacing:.08em; margin-bottom:14px; }
-  .track-rct h2{ color:var(--accent); }
-  .track-rwe h2{ color:var(--accent2); }
-  h2.plain{ color:var(--accent); }
+  .meta a{ color:var(--accent2); }
+  section{ margin-top:40px; }
+  h2{ font-size:1.12rem; text-transform:uppercase; letter-spacing:.08em; color:var(--accent); border-bottom:2px solid var(--line); padding-bottom:8px; margin-bottom:16px; }
   p{ margin-bottom:12px; }
   ul{ list-style:none; }
-  li{ padding:10px 0; border-bottom:1px solid var(--line); }
+  li{ padding:9px 0; border-bottom:1px solid var(--line); }
   li:last-child{ border-bottom:none; }
-  .role{ font-weight:600; }
-  .org{ color:var(--muted); }
-  .chips{ display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; }
+  .k{ font-weight:600; }
+  .v{ color:var(--muted); }
+  .chips{ display:flex; flex-wrap:wrap; gap:8px; }
   .chip{ background:var(--card); border:1px solid var(--line); border-radius:999px; padding:5px 14px; font-size:.92rem; }
-  .card{ background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:14px; }
-  .card h3{ font-size:1.05rem; margin-bottom:6px; }
-  .card p{ color:var(--muted); margin:0; font-size:.97rem; }
-  .grid{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
-  @media (max-width:640px){ .grid{ grid-template-columns:1fr; } }
-  .num{ font-size:1.5rem; font-weight:700; }
-  footer{ border-top:1px solid var(--line); padding-top:20px; color:var(--muted); font-size:.92rem; }
-  footer a{ color:var(--accent); text-decoration:none; }
+  footer{ margin-top:48px; border-top:1px solid var(--line); padding-top:20px; color:var(--muted); font-size:.92rem; }
+  footer a{ color:var(--accent2); }
 </style>
 </head>
 <body>
+
+<nav><div class="bar">
+  <a href="#home" data-i18n="nav_home">Home</a>
+  <a href="#trials" data-i18n="nav_trials">Clinical Trials</a>
+  <a href="#rwe" data-i18n="nav_rwe">Real-World Evidence</a>
+  <a href="#profile" data-i18n="nav_profile">Professional Profile</a>
+  <a href="#contact" data-i18n="nav_contact">Contact</a>
+  <div class="langs" role="group" aria-label="Language">
+    <button type="button" data-lang="en">EN</button>
+    <button type="button" data-lang="zh">中文</button>
+    <button type="button" data-lang="fr">FR</button>
+    <button type="button" data-lang="es">ES</button>
+  </div>
+</div></nav>
+
 <div class="wrap">
 
-<header>
-  <h1>Lichuan Leo Hong</h1>
-  <p class="kicker">Physician-Scientist · Medical &amp; Pharma Analytics</p>
-  <p class="tagline">From clinical evidence to real-world decisions. Two professional tracks — randomized clinical trials and real-world evidence — on one shared technical infrastructure.</p>
+<header id="home">
+  <h1 data-i18n="name">LICHUAN (LEO) HONG</h1>
+  <p class="degrees">MD · PhD</p>
+  <p class="role-line" data-i18n="role">Physician-Scientist — Senior Statistical Programming &amp; Real-World Evidence Professional</p>
+  <p class="tagline" data-i18n="tagline">From Clinical Evidence to Real-World Decisions.</p>
+  <p class="creed" data-i18n="creed">Clinical Expertise. Statistical Precision. Evidence Integrity.</p>
   <div class="meta">
-    <span>Toronto, Canada</span>
+    <span data-i18n="location">Toronto, Canada</span>
     <a href="mailto:lichuan.hong@outlook.com">lichuan.hong@outlook.com</a>
     <a href="https://www.linkedin.com/in/lichuanhong" rel="noopener">LinkedIn</a>
     <a href="https://github.com/homerlhong" rel="noopener">GitHub</a>
   </div>
 </header>
 
-<section>
-  <h2 class="plain">About</h2>
-  <p>I am an oncology clinical-trial statistical programmer with a neurosurgery background. I reconcile patient records, efficacy-endpoint rules, and submission data line by line, so teams can see which discrepancies must be resolved before database lock. In parallel, I build causal real-world evidence from population data — target-trial emulation, propensity methods, and survival analysis.</p>
-  <p>Three career arcs: neurosurgeon (Beijing Tiantan Hospital; Fujian Provincial Hospital), statistical programmer in regulated clinical research, and now medical AI and evidence science.</p>
-</section>
-
-<section class="track-rct">
-  <h2>01 · RCT — Clinical Trials</h2>
-  <div class="chips">
-    <span class="chip">Clinical Development</span>
-    <span class="chip">Statistical Programming</span>
-    <span class="chip">Regulatory Submissions</span>
-    <span class="chip">Endpoint Validation</span>
-    <span class="chip">Clinical Study Reports</span>
-  </div>
+<section id="assets">
+  <h2 data-i18n="assets_h">Core Professional Assets</h2>
   <ul>
-    <li><span class="role">Senior Statistical Programmer</span> — <span class="org">Everest Clinical Research, Toronto · 2021–2024</span><br>Programming across a portfolio of ~20 clinical trials (Phase II–IV), contributing to three FDA submissions; led a programming team of five. SDTM/ADaM datasets, TLFs, and independent QC. On-site sponsor secondment during the appointment.</li>
-    <li><span class="role">Senior Statistical Analyst I</span> — <span class="org">Tigermed, Toronto · 2025–2026</span><br>Three oncology and haematology projects; a 385-output TLF re-run delivered in three days; specification consistency across SAP, TLF shells, and ADaM specs. On-site sponsor secondment during the appointment.</li>
-    <li><span class="role">Endpoint validation</span> — <span class="org">Pre-lock PFS checks</span><br>Reconciling progression-free-survival discrepancies between patient records, imaging reports, and endpoint rules before database lock — the check I now offer trial teams as a focused service.</li>
+    <li><span class="k" data-i18n="a_med_k">Medical background</span> — <span class="v" data-i18n="a_med_v">MD; PhD in Neurosurgery, Tsinghua University; practising neurosurgeon (Beijing Tiantan Hospital; Fujian Provincial Hospital)</span></li>
+    <li><span class="k" data-i18n="a_rct_k">Clinical trials (RCT)</span> — <span class="v" data-i18n="a_rct_v">Everest Clinical Research and Tigermed; oncology clinical trials, Phase II–IV</span></li>
+    <li><span class="k" data-i18n="a_fda_k">Regulatory submissions</span> — <span class="v" data-i18n="a_fda_v">Contributed to three FDA submissions</span></li>
+    <li><span class="k" data-i18n="a_sig_k">Signature delivery</span> — <span class="v" data-i18n="a_sig_v">385 statistical outputs re-run and delivered in three days</span></li>
+    <li><span class="k" data-i18n="a_pfs_k">Clinical judgement</span> — <span class="v" data-i18n="a_pfs_v">Pre-lock PFS endpoint verification — reconciling records, imaging and endpoint rules before database lock</span></li>
+    <li><span class="k" data-i18n="a_rwe_k">Real-world evidence</span> — <span class="v" data-i18n="a_rwe_v">MUHC; ICES population data; target-trial emulation (TTE); IPTW causal inference</span></li>
+    <li><span class="k" data-i18n="a_tech_k">Technical credentials</span> — <span class="v" data-i18n="a_tech_v">Dual SAS certification; CDISC SDTM/ADaM; R; Python</span></li>
+    <li><span class="k" data-i18n="a_status_k">Work status</span> — <span class="v" data-i18n="a_status_v">Canadian Permanent Resident — fully authorised to work in Canada</span></li>
   </ul>
-  <p><span class="org">Working standards:</span> CDISC SDTM &amp; ADaM (ADTTE, ADAE, ADLB, ADVS), define.xml, CSR deliverables, ISS/ISE-style integrated analyses.</p>
 </section>
 
-<section class="track-rwe">
-  <h2>02 · RWE — Real-World Evidence</h2>
-  <div class="chips">
-    <span class="chip">Observational Studies</span>
-    <span class="chip">Causal Inference</span>
-    <span class="chip">Population Analytics</span>
-    <span class="chip">Drug Safety</span>
-    <span class="chip">HEOR</span>
-  </div>
+<section id="trials">
+  <h2 data-i18n="trials_h">Clinical Trials — Clinical Development &amp; Regulatory Programming</h2>
   <ul>
-    <li><span class="role">Researcher, Real-World Evidence</span> — <span class="org">McGill University Health Centre, Montréal</span><br>Target-trial emulation with IPTW on ICES population data; Statistics Canada–linked analyses. Cohort design, propensity methods, Cox and Kaplan-Meier survival analysis.</li>
-    <li><span class="role">SEER target-trial emulation</span> — <span class="org">Independent research programme</span><br>Emulating a target trial in SEER registry data for pituitary and craniopharyngioma tumours: eligibility, treatment strategies, and follow-up specified before analysis; code developed openly, record-level data never published.</li>
-    <li><span class="role">Evidence synthesis</span> — <span class="org">ITC / NMA</span><br>Indirect treatment comparisons and network meta-analysis supporting HEOR and evidence-generation work.</li>
+    <li><span class="k">Senior Statistical Programmer — Everest Clinical Research, Toronto · 2021–2024</span><br><span class="v" data-i18n="t_everest">Programming across a portfolio of ~20 clinical trials; three FDA submissions; led a programming team of five; SDTM/ADaM, TLFs and independent QC; on-site sponsor secondment.</span></li>
+    <li><span class="k">Senior Statistical Analyst I — Tigermed, Toronto · 2025–2026</span><br><span class="v" data-i18n="t_tiger">Three oncology and haematology projects; specification consistency across SAP, TLF shells and ADaM specs; 385-output re-run in three days; on-site sponsor secondment.</span></li>
   </ul>
-  <p><span class="org">Data environments:</span> ICES, EHR and claims-style data, SEER, OMOP / OHDSI common data model.</p>
-</section>
-
-<section>
-  <h2 class="plain">Shared Technical Infrastructure</h2>
   <div class="chips">
-    <span class="chip">SAS</span>
-    <span class="chip">R</span>
-    <span class="chip">Python</span>
-    <span class="chip">SQL</span>
-    <span class="chip">AI-assisted QC</span>
-    <span class="chip">Independent QC</span>
-    <span class="chip">Reproducible pipelines</span>
-  </div>
-  <div class="grid">
-    <div class="card">
-      <p class="num">216 documents · 14 topics</p>
-      <h3>Personal knowledge library</h3>
-      <p>A decade of clinical and statistical working papers organised into a searchable title library — RWE methods, CDISC standards, oncology, and clinical data practice. RCT and RWE holdings are catalogued separately, on shared infrastructure.</p>
-    </div>
-    <div class="card">
-      <p class="num">LEO HOMER AI</p>
-      <h3>Public evidence reports</h3>
-      <p>Free biotech equity research and clinical-evidence audits on GitHub: published trial results re-checked against protocols and endpoint definitions. Report #001 audits KEYNOTE-024.</p>
-    </div>
+    <span class="chip">SAS · R · SQL</span><span class="chip">CDISC SDTM / ADaM</span><span class="chip" data-i18n="c_tlf">TLF production &amp; QC</span><span class="chip" data-i18n="c_ep">Endpoint validation</span><span class="chip" data-i18n="c_csr">Clinical study reports</span>
   </div>
 </section>
 
-<section>
-  <h2 class="plain">Education &amp; Certification</h2>
+<section id="rwe">
+  <h2 data-i18n="rwe_h">Real-World Evidence — Causal Inference &amp; Population Health Analytics</h2>
   <ul>
-    <li><span class="role">PhD, Neurosurgery</span> — <span class="org">Tsinghua University</span></li>
-    <li><span class="role">MSc, Immunology</span> — <span class="org">Peking Union Medical College</span></li>
-    <li><span class="role">MD</span> — <span class="org">Fujian Medical University</span></li>
-    <li><span class="role">SAS Certified Professional</span> — <span class="org">Advanced Programming Using SAS 9.4 (2020); Base Programming Specialist (2019)</span></li>
-    <li><span class="role">CDISC SDTM/ADaM training</span> — <span class="org">2025 · ICH-GCP / TCPS 2: CORE</span></li>
+    <li><span class="k">Researcher, Real-World Evidence — McGill University Health Centre, Montréal</span><br><span class="v" data-i18n="r_muhc">Target-trial emulation with IPTW on ICES population data; Statistics Canada–linked analyses; cohort design, propensity methods, Cox and Kaplan-Meier survival analysis.</span></li>
+    <li><span class="k" data-i18n="r_seer_k">Independent research — SEER target-trial emulation</span><br><span class="v" data-i18n="r_seer">Emulating a target trial in SEER registry data for pituitary and craniopharyngioma tumours; protocol specified before analysis; code developed openly, record-level data never published.</span></li>
   </ul>
+  <div class="chips">
+    <span class="chip" data-i18n="c_tte">Target-trial emulation</span><span class="chip">IPTW / Propensity</span><span class="chip" data-i18n="c_surv">Survival analysis</span><span class="chip">ICES · SEER · OMOP</span><span class="chip">ITC / NMA</span><span class="chip">HEOR</span>
+  </div>
+</section>
+
+<section id="profile">
+  <h2 data-i18n="profile_h">Professional Profile</h2>
+  <ul>
+    <li><span class="k">PhD, Neurosurgery</span> — <span class="v">Tsinghua University</span></li>
+    <li><span class="k">MSc, Immunology</span> — <span class="v">Peking Union Medical College</span></li>
+    <li><span class="k">MD</span> — <span class="v">Fujian Medical University</span></li>
+    <li><span class="k">SAS Certified Professional</span> — <span class="v" data-i18n="p_sas">Advanced Programming Using SAS 9.4 (2020); Base Programming Specialist (2019)</span></li>
+    <li><span class="k">CDISC SDTM/ADaM</span> — <span class="v" data-i18n="p_cdisc">Training 2025 · ICH-GCP / TCPS 2: CORE</span></li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2 data-i18n="contact_h">Contact</h2>
+  <p data-i18n="contact_p">Open to Senior Statistical Programming and Real-World Evidence roles in Canada, and Canada-based consulting for international clients.</p>
+  <p><a href="mailto:lichuan.hong@outlook.com">lichuan.hong@outlook.com</a> · <a href="https://www.linkedin.com/in/lichuanhong" rel="noopener">LinkedIn</a> · <a href="https://github.com/homerlhong" rel="noopener">GitHub</a></p>
 </section>
 
 <footer>
-  <p>Open to Senior Statistical Programming and RWE roles in Canada, and Canada-based consulting for international clients. <a href="mailto:lichuan.hong@outlook.com">Get in touch</a>.</p>
+  <p data-i18n="foot">LEOHONG.CA — personal professional profile. Enterprise solutions: NAMTSO (namtsosolutions.com).</p>
 </footer>
 
 </div>
+
+<script>
+const I18N = {
+en:{nav_home:"Home",nav_trials:"Clinical Trials",nav_rwe:"Real-World Evidence",nav_profile:"Professional Profile",nav_contact:"Contact",name:"LICHUAN (LEO) HONG",role:"Physician-Scientist — Senior Statistical Programming & Real-World Evidence Professional",tagline:"From Clinical Evidence to Real-World Decisions.",creed:"Clinical Expertise. Statistical Precision. Evidence Integrity.",location:"Toronto, Canada",assets_h:"Core Professional Assets",a_med_k:"Medical background",a_med_v:"MD; PhD in Neurosurgery, Tsinghua University; practising neurosurgeon (Beijing Tiantan Hospital; Fujian Provincial Hospital)",a_rct_k:"Clinical trials (RCT)",a_rct_v:"Everest Clinical Research and Tigermed; oncology clinical trials, Phase II–IV",a_fda_k:"Regulatory submissions",a_fda_v:"Contributed to three FDA submissions",a_sig_k:"Signature delivery",a_sig_v:"385 statistical outputs re-run and delivered in three days",a_pfs_k:"Clinical judgement",a_pfs_v:"Pre-lock PFS endpoint verification — reconciling records, imaging and endpoint rules before database lock",a_rwe_k:"Real-world evidence",a_rwe_v:"MUHC; ICES population data; target-trial emulation (TTE); IPTW causal inference",a_tech_k:"Technical credentials",a_tech_v:"Dual SAS certification; CDISC SDTM/ADaM; R; Python",a_status_k:"Work status",a_status_v:"Canadian Permanent Resident — fully authorised to work in Canada",trials_h:"Clinical Trials — Clinical Development & Regulatory Programming",t_everest:"Programming across a portfolio of ~20 clinical trials; three FDA submissions; led a programming team of five; SDTM/ADaM, TLFs and independent QC; on-site sponsor secondment.",t_tiger:"Three oncology and haematology projects; specification consistency across SAP, TLF shells and ADaM specs; 385-output re-run in three days; on-site sponsor secondment.",c_tlf:"TLF production & QC",c_ep:"Endpoint validation",c_csr:"Clinical study reports",rwe_h:"Real-World Evidence — Causal Inference & Population Health Analytics",r_muhc:"Target-trial emulation with IPTW on ICES population data; Statistics Canada–linked analyses; cohort design, propensity methods, Cox and Kaplan-Meier survival analysis.",r_seer_k:"Independent research — SEER target-trial emulation",r_seer:"Emulating a target trial in SEER registry data for pituitary and craniopharyngioma tumours; protocol specified before analysis; code developed openly, record-level data never published.",c_tte:"Target-trial emulation",c_surv:"Survival analysis",profile_h:"Professional Profile",p_sas:"Advanced Programming Using SAS 9.4 (2020); Base Programming Specialist (2019)",p_cdisc:"Training 2025 · ICH-GCP / TCPS 2: CORE",contact_h:"Contact",contact_p:"Open to Senior Statistical Programming and Real-World Evidence roles in Canada, and Canada-based consulting for international clients.",foot:"LEOHONG.CA — personal professional profile. Enterprise solutions: NAMTSO (namtsosolutions.com)."},
+zh:{nav_home:"首页",nav_trials:"临床试验",nav_rwe:"真实世界证据",nav_profile:"专业履历",nav_contact:"联系方式",name:"洪礼传 (LEO HONG)",role:"医生科学家 — 高级统计编程与真实世界证据专家",tagline:"从临床证据到真实世界决策。",creed:"临床功底 · 统计精度 · 证据诚信",location:"加拿大多伦多",assets_h:"核心职业资产",a_med_k:"医学背景",a_med_v:"医学博士；清华大学神经外科博士；神经外科执业经历（北京天坛医院、福建省立医院）",a_rct_k:"临床试验（RCT）",a_rct_v:"Everest Clinical Research 与 Tigermed；肿瘤临床试验，II–IV 期",a_fda_k:"注册申报",a_fda_v:"参与三次 FDA 申报",a_sig_k:"代表性交付",a_sig_v:"385 项统计输出三天内重跑交付",a_pfs_k:"临床判断力",a_pfs_v:"PFS 锁库前终点核查——在数据库锁定前核对病历、影像与终点规则",a_rwe_k:"真实世界证据",a_rwe_v:"MUHC；ICES 人群数据；目标试验模拟（TTE）；IPTW 因果推断",a_tech_k:"技术资质",a_tech_v:"SAS 双证；CDISC SDTM/ADaM；R；Python",a_status_k:"工作资格",a_status_v:"加拿大永久居民——可在加拿大合法全职工作",trials_h:"临床试验 — 临床研发与注册编程",t_everest:"负责约 20 项临床试验的统计编程；参与三次 FDA 申报；带领 5 人编程团队；SDTM/ADaM、TLF 与独立 QC；期间驻场申办方。",t_tiger:"三个肿瘤与血液病项目；把关 SAP、TLF 壳与 ADaM 规格的一致性；385 项输出三天重跑；期间驻场申办方。",c_tlf:"TLF 制作与 QC",c_ep:"终点核查",c_csr:"临床研究报告",rwe_h:"真实世界证据 — 因果推断与人群健康分析",r_muhc:"在 ICES 人群数据上以 IPTW 进行目标试验模拟；加拿大统计局关联分析；队列设计、倾向性方法、Cox 与 Kaplan-Meier 生存分析。",r_seer_k:"独立研究 — SEER 目标试验模拟",r_seer:"在 SEER 登记数据中模拟目标试验，研究垂体瘤与颅咽管瘤；分析前先定方案；代码公开开发，记录级数据永不发表。",c_tte:"目标试验模拟",c_surv:"生存分析",profile_h:"专业履历",p_sas:"SAS 9.4 高级编程认证（2020）；SAS 基础编程专家认证（2019）",p_cdisc:"培训 2025 · ICH-GCP / TCPS 2: CORE",contact_h:"联系方式",contact_p:"正在寻找加拿大的高级统计编程与真实世界证据岗位，也接受以加拿大为基地的国际客户咨询合作。",foot:"LEOHONG.CA — 个人职业名片。企业解决方案：NAMTSO（namtsosolutions.com）。"},
+fr:{nav_home:"Accueil",nav_trials:"Essais cliniques",nav_rwe:"Données probantes en vie réelle",nav_profile:"Profil professionnel",nav_contact:"Contact",name:"LICHUAN (LEO) HONG",role:"Médecin-chercheur — Professionnel principal, programmation statistique et données probantes en vie réelle",tagline:"Des données cliniques aux décisions en vie réelle.",creed:"Expertise clinique. Précision statistique. Intégrité des preuves.",location:"Toronto, Canada",assets_h:"Actifs professionnels clés",a_med_k:"Formation médicale",a_med_v:"MD ; PhD en neurochirurgie, Université Tsinghua ; neurochirurgien praticien (Hôpital Tiantan de Pékin ; Hôpital provincial du Fujian)",a_rct_k:"Essais cliniques (ECR)",a_rct_v:"Everest Clinical Research et Tigermed ; essais cliniques en oncologie, phases II à IV",a_fda_k:"Soumissions réglementaires",a_fda_v:"Contribution à trois soumissions à la FDA",a_sig_k:"Réalisation signature",a_sig_v:"385 sorties statistiques réexécutées et livrées en trois jours",a_pfs_k:"Jugement clinique",a_pfs_v:"Vérification de l'endpoint PFS avant verrouillage — réconciliation des dossiers, de l'imagerie et des règles d'endpoint avant le verrouillage de la base",a_rwe_k:"Données probantes en vie réelle",a_rwe_v:"CUSM ; données populationnelles de l'ICES ; émulation d'essai cible (TTE) ; inférence causale par IPTW",a_tech_k:"Titres techniques",a_tech_v:"Double certification SAS ; CDISC SDTM/ADaM ; R ; Python",a_status_k:"Statut de travail",a_status_v:"Résident permanent du Canada — pleinement autorisé à travailler au Canada",trials_h:"Essais cliniques — Développement clinique et programmation réglementaire",t_everest:"Programmation statistique sur un portefeuille d'environ 20 essais cliniques ; trois soumissions à la FDA ; direction d'une équipe de programmation de cinq personnes ; SDTM/ADaM, TLF et QC indépendant ; détachement sur site chez le promoteur.",t_tiger:"Trois projets en oncologie et en hématologie ; gouvernance de la cohérence entre SAP, coquilles TLF et spécifications ADaM ; réexécution de 385 sorties en trois jours ; détachement sur site chez le promoteur.",c_tlf:"Production TLF et QC",c_ep:"Validation des endpoints",c_csr:"Rapports d'étude clinique",rwe_h:"Données probantes en vie réelle — Inférence causale et analytique en santé des populations",r_muhc:"Émulation d'essai cible avec IPTW sur les données populationnelles de l'ICES ; analyses liées à Statistique Canada ; conception de cohortes, méthodes de propension, analyses de survie Cox et Kaplan-Meier.",r_seer_k:"Recherche indépendante — Émulation d'essai cible SEER",r_seer:"Émulation d'un essai cible dans les données du registre SEER pour les tumeurs hypophysaires et les craniopharyngiomes ; protocole spécifié avant l'analyse ; code développé ouvertement, données au niveau des dossiers jamais publiées.",c_tte:"Émulation d'essai cible",c_surv:"Analyse de survie",profile_h:"Profil professionnel",p_sas:"Programmation avancée SAS 9.4 (2020) ; Spécialiste en programmation de base (2019)",p_cdisc:"Formation 2025 · ICH-GCP / TCPS 2 : CORE",contact_h:"Contact",contact_p:"Ouvert aux postes principaux en programmation statistique et en données probantes en vie réelle au Canada, ainsi qu'au conseil basé au Canada pour des clients internationaux.",foot:"LEOHONG.CA — profil professionnel personnel. Solutions d'entreprise : NAMTSO (namtsosolutions.com)."},
+es:{nav_home:"Inicio",nav_trials:"Ensayos clínicos",nav_rwe:"Evidencia del mundo real",nav_profile:"Perfil profesional",nav_contact:"Contacto",name:"LICHUAN (LEO) HONG",role:"Médico-científico — Profesional sénior en programación estadística y evidencia del mundo real",tagline:"De la evidencia clínica a las decisiones del mundo real.",creed:"Experiencia clínica. Precisión estadística. Integridad de la evidencia.",location:"Toronto, Canadá",assets_h:"Activos profesionales principales",a_med_k:"Formación médica",a_med_v:"MD; PhD en Neurocirugía, Universidad Tsinghua; neurocirujano en ejercicio (Hospital Tiantan de Pekín; Hospital Provincial de Fujian)",a_rct_k:"Ensayos clínicos (ECA)",a_rct_v:"Everest Clinical Research y Tigermed; ensayos clínicos de oncología, fases II–IV",a_fda_k:"Presentaciones regulatorias",a_fda_v:"Contribución a tres presentaciones ante la FDA",a_sig_k:"Entrega emblemática",a_sig_v:"385 salidas estadísticas reejecutadas y entregadas en tres días",a_pfs_k:"Juicio clínico",a_pfs_v:"Verificación del criterio PFS antes del cierre — conciliación de registros, imagenología y reglas de criterios antes del cierre de la base de datos",a_rwe_k:"Evidencia del mundo real",a_rwe_v:"MUHC; datos poblacionales de ICES; emulación de ensayo objetivo (TTE); inferencia causal con IPTW",a_tech_k:"Credenciales técnicas",a_tech_v:"Doble certificación SAS; CDISC SDTM/ADaM; R; Python",a_status_k:"Estatus laboral",a_status_v:"Residente permanente de Canadá — plenamente autorizado para trabajar en Canadá",trials_h:"Ensayos clínicos — Desarrollo clínico y programación regulatoria",t_everest:"Programación estadística en una cartera de ~20 ensayos clínicos; tres presentaciones ante la FDA; liderazgo de un equipo de programación de cinco personas; SDTM/ADaM, TLF y QC independiente; asignación en sitio con el patrocinador.",t_tiger:"Tres proyectos de oncología y hematología; gobernanza de consistencia entre SAP, plantillas TLF y especificaciones ADaM; reejecución de 385 salidas en tres días; asignación en sitio con el patrocinador.",c_tlf:"Producción de TLF y QC",c_ep:"Validación de criterios",c_csr:"Informes de estudios clínicos",rwe_h:"Evidencia del mundo real — Inferencia causal y analítica de salud poblacional",r_muhc:"Emulación de ensayo objetivo con IPTW sobre datos poblacionales de ICES; análisis vinculados a Statistics Canada; diseño de cohortes, métodos de propensión, análisis de supervivencia Cox y Kaplan-Meier.",r_seer_k:"Investigación independiente — Emulación de ensayo objetivo en SEER",r_seer:"Emulación de un ensayo objetivo en datos del registro SEER para tumores hipofisarios y craneofaringiomas; protocolo especificado antes del análisis; código desarrollado abiertamente, datos a nivel de registro nunca publicados.",c_tte:"Emulación de ensayo objetivo",c_surv:"Análisis de supervivencia",profile_h:"Perfil profesional",p_sas:"Programación avanzada con SAS 9.4 (2020); Especialista en programación básica (2019)",p_cdisc:"Formación 2025 · ICH-GCP / TCPS 2: CORE",contact_h:"Contacto",contact_p:"Abierto a puestos sénior de programación estadística y evidencia del mundo real en Canadá, y a consultoría con base en Canadá para clientes internacionales.",foot:"LEOHONG.CA — perfil profesional personal. Soluciones empresariales: NAMTSO (namtsosolutions.com)."}
+};
+const TITLES={en:"Lichuan Leo Hong — Physician-Scientist · Statistical Programming & Real-World Evidence",zh:"洪礼传 — 医生科学家 · 统计编程与真实世界证据",fr:"Lichuan Leo Hong — Médecin-chercheur · Programmation statistique et données probantes en vie réelle",es:"Lichuan Leo Hong — Médico-científico · Programación estadística y evidencia del mundo real"};
+function setLang(code){
+  if(!I18N[code]) code='en';
+  document.documentElement.lang = code==='zh' ? 'zh-CN' : code;
+  document.title = TITLES[code];
+  document.querySelectorAll('[data-i18n]').forEach(el=>{ const k=el.getAttribute('data-i18n'); if(I18N[code][k]) el.textContent=I18N[code][k]; });
+  document.querySelectorAll('.langs button').forEach(b=>b.setAttribute('aria-current', String(b.dataset.lang===code)));
+  try{ sessionStorage.setItem('site-lang', code); }catch(e){}
+  const url=new URL(location.href);
+  if(code==='en') url.searchParams.delete('lang'); else url.searchParams.set('lang', code);
+  history.replaceState(null,'',url.pathname+url.search+url.hash);
+}
+(function(){
+  const params=new URLSearchParams(location.search);
+  let code=params.get('lang');
+  if(!I18N[code]){ try{ code=sessionStorage.getItem('site-lang'); }catch(e){} }
+  document.querySelectorAll('.langs button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+  setLang(I18N[code]?code:'en');
+})();
+</script>
 </body>
 </html>

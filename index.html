@@ -3,38 +3,45 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lichuan Leo Hong — Clinical Statistics & Real-World Evidence</title>
-<meta name="description" content="Senior clinical statistics and RWE professional with physician-scientist training: oncology, regulatory clinical programming (SAS/R, CDISC), and causal real-world evidence analytics. Toronto, Canada.">
+<title>Lichuan Leo Hong — Physician-Scientist · Medical &amp; Pharma Analytics</title>
+<meta name="description" content="Dual-track portfolio: RCT clinical-trial statistical programming and regulatory submissions, and RWE causal real-world evidence research. SAS · R · CDISC · ICES. Toronto, Canada.">
 <style>
   :root{
     --bg:#ffffff; --text:#1a1d21; --muted:#5b6470; --line:#e3e7ec;
-    --accent:#0b5cad; --card:#f6f8fa;
+    --accent:#0b5cad; --accent2:#7a3ea1; --card:#f6f8fa;
   }
   @media (prefers-color-scheme: dark){
-    :root{ --bg:#101418; --text:#e8ecf1; --muted:#9aa5b1; --line:#262d36; --accent:#5ea8e8; --card:#171c22; }
+    :root{ --bg:#101418; --text:#e8ecf1; --muted:#9aa5b1; --line:#262d36; --accent:#5ea8e8; --accent2:#c39ae0; --card:#171c22; }
   }
   *{ box-sizing:border-box; margin:0; padding:0; }
   body{ font-family:"Optimistic AI VF", system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--text); line-height:1.6; font-size:17px; }
-  .wrap{ max-width:860px; margin:0 auto; padding:56px 24px 72px; }
+  .wrap{ max-width:880px; margin:0 auto; padding:56px 24px 72px; }
   header{ border-bottom:1px solid var(--line); padding-bottom:28px; margin-bottom:36px; }
   h1{ font-size:2.1rem; line-height:1.2; letter-spacing:-.01em; }
-  .tagline{ margin-top:12px; font-size:1.12rem; color:var(--muted); max-width:46em; }
+  .kicker{ margin-top:8px; font-size:1.05rem; font-weight:600; color:var(--accent); }
+  .tagline{ margin-top:10px; font-size:1.08rem; color:var(--muted); max-width:46em; }
   .meta{ margin-top:16px; display:flex; flex-wrap:wrap; gap:8px 20px; font-size:.95rem; }
   .meta a{ color:var(--accent); text-decoration:none; }
   .meta a:hover{ text-decoration:underline; }
   section{ margin-bottom:38px; }
-  h2{ font-size:1.15rem; text-transform:uppercase; letter-spacing:.08em; color:var(--accent); margin-bottom:14px; }
+  h2{ font-size:1.15rem; text-transform:uppercase; letter-spacing:.08em; margin-bottom:14px; }
+  .track-rct h2{ color:var(--accent); }
+  .track-rwe h2{ color:var(--accent2); }
+  h2.plain{ color:var(--accent); }
   p{ margin-bottom:12px; }
   ul{ list-style:none; }
   li{ padding:10px 0; border-bottom:1px solid var(--line); }
   li:last-child{ border-bottom:none; }
   .role{ font-weight:600; }
   .org{ color:var(--muted); }
-  .chips{ display:flex; flex-wrap:wrap; gap:8px; }
+  .chips{ display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; }
   .chip{ background:var(--card); border:1px solid var(--line); border-radius:999px; padding:5px 14px; font-size:.92rem; }
   .card{ background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:14px; }
   .card h3{ font-size:1.05rem; margin-bottom:6px; }
   .card p{ color:var(--muted); margin:0; font-size:.97rem; }
+  .grid{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  @media (max-width:640px){ .grid{ grid-template-columns:1fr; } }
+  .num{ font-size:1.5rem; font-weight:700; }
   footer{ border-top:1px solid var(--line); padding-top:20px; color:var(--muted); font-size:.92rem; }
   footer a{ color:var(--accent); text-decoration:none; }
 </style>
@@ -44,64 +51,83 @@
 
 <header>
   <h1>Lichuan Leo Hong</h1>
-  <p class="tagline">Senior clinical statistics and real-world evidence professional with physician-scientist training — combining oncology domain expertise, regulatory clinical programming, and causal RWE analytics.</p>
+  <p class="kicker">Physician-Scientist · Medical &amp; Pharma Analytics</p>
+  <p class="tagline">From clinical evidence to real-world decisions. Two professional tracks — randomized clinical trials and real-world evidence — on one shared technical infrastructure.</p>
   <div class="meta">
     <span>Toronto, Canada</span>
     <a href="mailto:lichuan.hong@outlook.com">lichuan.hong@outlook.com</a>
     <a href="https://www.linkedin.com/in/lichuanhong" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/homerlhong" rel="noopener">GitHub</a>
   </div>
 </header>
 
 <section>
-  <h2>About</h2>
-  <p>I am an oncology clinical-trial statistical programmer with a neurosurgery background. I reconcile patient records, efficacy-endpoint rules, and submission data line by line, so teams can see which discrepancies must be resolved before database lock.</p>
-  <p>My career runs in three arcs: neurosurgeon, programmer, and now medical AI and evidence science. I trained and practised neurosurgery at Beijing Tiantan Hospital and Fujian Provincial Hospital, completed a PhD in neurosurgery at Tsinghua University, and have spent the years since working in regulated clinical data — statistical programming for oncology trials and real-world evidence studies in Canadian and international CRO settings.</p>
+  <h2 class="plain">About</h2>
+  <p>I am an oncology clinical-trial statistical programmer with a neurosurgery background. I reconcile patient records, efficacy-endpoint rules, and submission data line by line, so teams can see which discrepancies must be resolved before database lock. In parallel, I build causal real-world evidence from population data — target-trial emulation, propensity methods, and survival analysis.</p>
+  <p>Three career arcs: neurosurgeon (Beijing Tiantan Hospital; Fujian Provincial Hospital), statistical programmer in regulated clinical research, and now medical AI and evidence science.</p>
 </section>
 
-<section>
-  <h2>Expertise</h2>
+<section class="track-rct">
+  <h2>01 · RCT — Clinical Trials</h2>
   <div class="chips">
-    <span class="chip">SAS / R / SQL</span>
-    <span class="chip">CDISC SDTM &amp; ADaM</span>
-    <span class="chip">Oncology trials (Phase II–IV)</span>
-    <span class="chip">Efficacy-endpoint verification</span>
-    <span class="chip">Target-trial emulation</span>
-    <span class="chip">IPTW / causal inference</span>
-    <span class="chip">ITC / NMA</span>
-    <span class="chip">TLF production &amp; QC</span>
-    <span class="chip">Regulatory submissions</span>
-    <span class="chip">OMOP / OHDSI</span>
+    <span class="chip">Clinical Development</span>
+    <span class="chip">Statistical Programming</span>
+    <span class="chip">Regulatory Submissions</span>
+    <span class="chip">Endpoint Validation</span>
+    <span class="chip">Clinical Study Reports</span>
   </div>
-</section>
-
-<section>
-  <h2>Experience</h2>
   <ul>
-    <li><span class="role">Senior Statistical Analyst I</span> — <span class="org">Tigermed, Toronto · 2025–2026</span><br>Oncology and haematology trial programming (SDTM/ADaM, TLFs); on-site secondment to a sponsor during the appointment.</li>
-    <li><span class="role">Senior Statistical Programmer</span> — <span class="org">Everest Clinical Research, Toronto · 2021–2024</span><br>Statistical programming across a portfolio of clinical trials, contributing to three FDA submissions; led a programming team of five.</li>
-    <li><span class="role">Researcher, Real-World Evidence</span> — <span class="org">McGill University Health Centre, Montréal</span><br>Target-trial emulation with propensity methods (IPTW) on ICES data, with Statistics Canada–linked analyses.</li>
-    <li><span class="role">Neurosurgeon</span> — <span class="org">Beijing Tiantan Hospital · Fujian Provincial Hospital · 2010–2019</span><br>Clinical neurosurgery and emergency surgery; investigator-initiated neuro-oncology research.</li>
+    <li><span class="role">Senior Statistical Programmer</span> — <span class="org">Everest Clinical Research, Toronto · 2021–2024</span><br>Programming across a portfolio of ~20 clinical trials (Phase II–IV), contributing to three FDA submissions; led a programming team of five. SDTM/ADaM datasets, TLFs, and independent QC. On-site sponsor secondment during the appointment.</li>
+    <li><span class="role">Senior Statistical Analyst I</span> — <span class="org">Tigermed, Toronto · 2025–2026</span><br>Three oncology and haematology projects; a 385-output TLF re-run delivered in three days; specification consistency across SAP, TLF shells, and ADaM specs. On-site sponsor secondment during the appointment.</li>
+    <li><span class="role">Endpoint validation</span> — <span class="org">Pre-lock PFS checks</span><br>Reconciling progression-free-survival discrepancies between patient records, imaging reports, and endpoint rules before database lock — the check I now offer trial teams as a focused service.</li>
   </ul>
+  <p><span class="org">Working standards:</span> CDISC SDTM &amp; ADaM (ADTTE, ADAE, ADLB, ADVS), define.xml, CSR deliverables, ISS/ISE-style integrated analyses.</p>
+</section>
+
+<section class="track-rwe">
+  <h2>02 · RWE — Real-World Evidence</h2>
+  <div class="chips">
+    <span class="chip">Observational Studies</span>
+    <span class="chip">Causal Inference</span>
+    <span class="chip">Population Analytics</span>
+    <span class="chip">Drug Safety</span>
+    <span class="chip">HEOR</span>
+  </div>
+  <ul>
+    <li><span class="role">Researcher, Real-World Evidence</span> — <span class="org">McGill University Health Centre, Montréal</span><br>Target-trial emulation with IPTW on ICES population data; Statistics Canada–linked analyses. Cohort design, propensity methods, Cox and Kaplan-Meier survival analysis.</li>
+    <li><span class="role">SEER target-trial emulation</span> — <span class="org">Independent research programme</span><br>Emulating a target trial in SEER registry data for pituitary and craniopharyngioma tumours: eligibility, treatment strategies, and follow-up specified before analysis; code developed openly, record-level data never published.</li>
+    <li><span class="role">Evidence synthesis</span> — <span class="org">ITC / NMA</span><br>Indirect treatment comparisons and network meta-analysis supporting HEOR and evidence-generation work.</li>
+  </ul>
+  <p><span class="org">Data environments:</span> ICES, EHR and claims-style data, SEER, OMOP / OHDSI common data model.</p>
 </section>
 
 <section>
-  <h2>Selected work</h2>
-  <div class="card">
-    <h3>LEO HOMER AI — evidence reports</h3>
-    <p>Free, public biotech equity research and clinical-evidence audits: published trial results re-checked against their protocols and endpoint definitions, report by report. Report #001 audits KEYNOTE-024.</p>
+  <h2 class="plain">Shared Technical Infrastructure</h2>
+  <div class="chips">
+    <span class="chip">SAS</span>
+    <span class="chip">R</span>
+    <span class="chip">Python</span>
+    <span class="chip">SQL</span>
+    <span class="chip">AI-assisted QC</span>
+    <span class="chip">Independent QC</span>
+    <span class="chip">Reproducible pipelines</span>
   </div>
-  <div class="card">
-    <h3>Pre-lock PFS endpoint checks</h3>
-    <p>A focused verification service for trial teams: progression-free-survival discrepancies between patient records, imaging reports, and endpoint rules, reconciled before database lock.</p>
-  </div>
-  <div class="card">
-    <h3>Personal knowledge library</h3>
-    <p>A decade of clinical and statistical working papers, organised into a searchable library of 216 documents across 14 topics — RWE methods, CDISC standards, oncology, and clinical data practice.</p>
+  <div class="grid">
+    <div class="card">
+      <p class="num">216 documents · 14 topics</p>
+      <h3>Personal knowledge library</h3>
+      <p>A decade of clinical and statistical working papers organised into a searchable title library — RWE methods, CDISC standards, oncology, and clinical data practice. RCT and RWE holdings are catalogued separately, on shared infrastructure.</p>
+    </div>
+    <div class="card">
+      <p class="num">LEO HOMER AI</p>
+      <h3>Public evidence reports</h3>
+      <p>Free biotech equity research and clinical-evidence audits on GitHub: published trial results re-checked against protocols and endpoint definitions. Report #001 audits KEYNOTE-024.</p>
+    </div>
   </div>
 </section>
 
 <section>
-  <h2>Education &amp; certification</h2>
+  <h2 class="plain">Education &amp; Certification</h2>
   <ul>
     <li><span class="role">PhD, Neurosurgery</span> — <span class="org">Tsinghua University</span></li>
     <li><span class="role">MSc, Immunology</span> — <span class="org">Peking Union Medical College</span></li>
